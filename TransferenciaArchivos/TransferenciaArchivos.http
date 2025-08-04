@@ -1,0 +1,6 @@
+@TransferenciaArchivos_HostAddress = http://localhost:5077
+
+GET {{TransferenciaArchivos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

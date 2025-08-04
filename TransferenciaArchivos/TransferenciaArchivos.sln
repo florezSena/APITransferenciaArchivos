@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransferenciaArchivos", "TransferenciaArchivos.csproj", "{DE975C98-234F-4C57-A0F6-B4ECE82FE88B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE975C98-234F-4C57-A0F6-B4ECE82FE88B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE975C98-234F-4C57-A0F6-B4ECE82FE88B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE975C98-234F-4C57-A0F6-B4ECE82FE88B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE975C98-234F-4C57-A0F6-B4ECE82FE88B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {274A4E38-F03B-45B2-8DD4-115A6FE7A8AD}
+	EndGlobalSection
+EndGlobal
